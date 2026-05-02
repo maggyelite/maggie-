@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jiko Kitchen | Menu</title>
+    <style>
+        :root {
+            --primary-color: #e67e22; /* Burnt Orange */
+            --secondary-color: #2c3e50; /* Dark Slate */
+            --bg-color: #fcfaf7;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--secondary-color);
+        }
+
+        header {
+            background-color: var(--secondary-color);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        header h1 {
+            margin: 0;
+            letter-spacing: 2px;
+            color: var(--primary-color);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        .menu-section {
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            text-align: center;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 15px;
+        }
+
+        .item-info {
+            flex: 1;
+        }
+
+        .item-name {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .item-description {
+            font-size: 0.9rem;
+            color: #666;
+            font-style: italic;
+        }
+
+        .item-price {
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-left: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+            background: #eee;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>JIKO KITCHEN</h1>
+    <p>Authentic Kenyan Flavors</p>
+</header>
+
+<div class="container">
+    
+    <section class="menu-section">
+        <h2 class="section-title">Main Courses</h2>
+        
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">Nyama Choma (Full/Half)</div>
+                <div class="item-description">Slow-roasted goat meat served with kachumbari.</div>
+            </div>
+            <div class="item-price">KSh 1,200</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">Wet Fry Tilapia</div>
+                <div class="item-description">Fresh lake fish simmered in tomatoes, onions, and coriander.</div>
+            </div>
+            <div class="item-price">KSh 850</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">Beef Stew & Rice/Ugali</div>
+                <div class="item-description">Tender beef chunks in a thick savory gravy.</div>
+            </div>
+            <div class="item-price">KSh 450</div>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <h2 class="section-title">Sides & Extras</h2>
+        
+        <div class="menu-item">
+            <div class="item-name">Ugali / Chapati</div>
+            <div class="item-price">KSh 50</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-name">Sukuma Wiki / Managu</div>
+            <div class="item-price">KSh 100</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-name">Masala Chips</div>
+            <div class="item-price">KSh 250</div>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <h2 class="section-title">Beverages</h2>
+        
+        <div class="menu-item">
+            <div class="item-name">Dawa (Hot/Cold)</div>
+            <div class="item-price">KSh 200</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-name">Soda (300ml)</div>
+            <div class="item-price">KSh 100</div>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Jiko Kitchen. Located along Ngong Road, Nairobi.</p>
+</footer>
+
+</body>
+</html
